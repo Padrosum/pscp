@@ -1,0 +1,8 @@
+model = "deepseek/deepseek-v4-flash"
+output_dir = "translations"
+cache_dir = ".cache"
+target_language = "Turkish"
+chunk_max_chars = 12000
+request_timeout_seconds = 120
+max_retries = 4
+concurrency = 1

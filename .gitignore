@@ -1,0 +1,6 @@
+/pscp
+/config.toml
+/.cache/
+/translations/*.md
+!/translations/.gitkeep
+*.tmp
